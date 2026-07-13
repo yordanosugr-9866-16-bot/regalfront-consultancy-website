@@ -1,0 +1,7 @@
+# Never commit real credentials — copy api/config.sample.php to
+# api/config.php, fill in real values, and keep it local/on the server only.
+api/config.php
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db

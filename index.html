@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGALFRONT Consultancy PLC - Transforming Ideas into Sustainable Impact</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        regalNavy: {
+                            50: '#f1f5f9',
+                            100: '#e2e8f0',
+                            800: '#0f172a',
+                            900: '#070a13',
+                            primary: '#111e38',
+                            secondary: '#1b2d52'
+                        },
+                        regalGold: {
+                            50: '#fefbf3',
+                            100: '#fdf4db',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#92400e',
+                            primary: '#c5a85c',
+                            hover: '#b09247'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+    <!-- Google Search Console verification — replace CONTENT_VALUE_HERE once you have your code -->
+    <!-- <meta name="google-site-verification" content="CONTENT_VALUE_HERE" /> -->
+
+    <!-- Google Tag Manager — replace GTM-KMQ83BQK (both here and in <body>) with your real Container ID -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KMQ83BQK');</script>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KMQ83BQK"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- MAIN HEADER -->
+    <header class="bg-white shadow-md sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- LOGO WITH SVG EMBED -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="relative w-14 h-14 flex-shrink-0 transition-transform group-hover:scale-105">
+                        <!-- Custom SVG Shield Logo inspired by Hompage REGALFRONT CONSULTANCY PLC.docx -->
+                        <svg viewBox="0 0 120 120" class="w-full h-full">
+                            <!-- Golden Crown -->
+                            <path d="M40,25 L50,33 L60,20 L70,33 L80,25 L75,38 L45,38 Z" fill="#c5a85c" />
+                            <circle cx="40" cy="24" r="1.5" fill="#c5a85c" />
+                            <circle cx="60" cy="19" r="2" fill="#c5a85c" />
+                            <circle cx="80" cy="24" r="1.5" fill="#c5a85c" />
+                            
+                            <!-- Navy Shield -->
+                            <path d="M30,40 C30,40 30,85 60,98 C90,85 90,40 90,40 Z" fill="#111e38" stroke="#c5a85c" stroke-width="2" />
+                            
+                            <!-- Gold Bar Chart inside Shield -->
+                            <rect x="42" y="68" width="5" height="12" fill="#c5a85c" rx="1" />
+                            <rect x="51" y="60" width="5" height="20" fill="#c5a85c" rx="1" />
+                            <rect x="60" y="52" width="5" height="28" fill="#c5a85c" rx="1" />
+                            <rect x="69" y="45" width="5" height="35" fill="#c5a85c" rx="1" />
+                            
+                            <!-- Upward Golden Arrow -->
+                            <path d="M40,82 Q60,78 78,66 L74,62 L84,62 L84,72 L80,68 Q60,80 40,84 Z" fill="#dfc88a" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="text-regalNavy-primary font-bold text-lg leading-tight tracking-wider uppercase">Regalfront</div>
+                        <div class="text-regalGold-primary text-xs font-semibold tracking-widest uppercase">Consultancy PLC</div>
+                    </div>
+                </a>
+
+                <!-- DESKTOP NAVIGATION -->
+                <nav class="hidden md:flex space-x-6 lg:space-x-8">
+                    <a href="#home" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">Home</a>
+                    <a href="#about" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">About Us</a>
+                    <a href="#services" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">Our Services</a>
+                    <a href="#sectors" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">Sectors Supported</a>
+                    <a href="#impact" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">Impact</a>
+                    <a href="#opportunities" class="text-regalNavy-primary hover:text-regalGold-primary font-medium text-sm transition-colors duration-150">Updates</a>
+                </nav>
+
+                <!-- CTA BUTTON -->
+                <div class="hidden md:flex items-center">
+                    <a href="#contact" class="bg-regalNavy-primary hover:bg-regalNavy-secondary text-white font-medium text-sm px-5 py-2.5 rounded-lg border border-regalGold-primary/40 hover:border-regalGold-primary transition-all duration-200 shadow-sm flex items-center space-x-1">
+                        <span>Get Consultation</span>
+                        <svg class="w-4 h-4 ml-1 text-regalGold-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+
+                <!-- MOBILE HAMBURGER MENU BUTTON -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-regalNavy-primary focus:outline-none p-2 rounded-md hover:bg-gray-100" aria-label="Toggle menu">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path id="hamburger-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                            <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU DRAWER -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 py-3 px-4 shadow-inner space-y-2">
+            <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">Home</a>
+            <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">About Us</a>
+            <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">Our Services</a>
+            <a href="#sectors" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">Sectors Supported</a>
+            <a href="#impact" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">Our Impact</a>
+            <a href="#opportunities" class="block px-3 py-2 rounded-md text-base font-medium text-regalNavy-primary hover:bg-regalNavy-50 hover:text-regalGold-primary transition">Opportunities & News</a>
+            <a href="#contact" class="block w-full text-center mt-4 bg-regalNavy-primary text-white font-medium py-2.5 rounded-lg border border-regalGold-primary/40">Inquire Now</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative bg-gradient-to-br from-regalNavy-primary via-regalNavy-secondary to-regalNavy-primary text-white py-16 sm:py-24 overflow-hidden">
+        <!-- Background Overlay Decorative Shapes -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 w-72 h-72 rounded-full bg-regalGold-primary filter blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 rounded-full bg-blue-400 filter blur-3xl"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Narrative -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center space-x-2 bg-regalNavy-800/80 border border-regalGold-primary/30 rounded-full px-3.5 py-1.5 text-xs font-semibold tracking-wider text-regalGold-primary uppercase">
+                    <span class="w-2 h-2 rounded-full bg-regalGold-primary animate-pulse"></span>
+                    <span>Professional Resource Mobilization Advisory</span>
+                </div>
+                
+                <h1 class="serif-title text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+                    Transforming Ideas into <br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-regalGold-primary to-yellow-300">Funded Projects</span> and <br>
+                    Sustainable Impact
+                </h1>
+                
+                <p class="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                    REGALFRONT Consultancy PLC is a leading Ethiopian consulting firm dedicated to supporting civil society, NGOs, INGOs, UN agencies, government institutions, and development partners in securing funding, establishing systems, and strengthening capacity.
+                </p>
+
+                <!-- Bullet badges -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                    <div class="flex items-center space-x-2 text-sm text-gray-200">
+                        <svg class="w-5 h-5 text-regalGold-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                        <span>Proposal Writing</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-sm text-gray-200">
+                        <svg class="w-5 h-5 text-regalGold-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                        <span>Resource Mobilization</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-sm text-gray-200">
+                        <svg class="w-5 h-5 text-regalGold-primary flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"></path></svg>
+                        <span>Capacity Building</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#contact" class="px-6 py-3.5 bg-regalGold-primary hover:bg-regalGold-hover text-regalNavy-primary font-bold rounded-lg text-center shadow-lg transform transition active:scale-95 duration-150">
+                        Discuss Your Project Proposal
+                    </a>
+                    <a href="#services" class="px-6 py-3.5 bg-white/10 hover:bg-white/15 text-white font-semibold rounded-lg text-center border border-white/20 transition duration-150">
+                        Explore Key Services
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Interactive Highlights Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-white/20 shadow-2xl space-y-6">
+                    <h3 class="text-xl font-bold border-b border-white/10 pb-3 text-regalGold-primary">Our Track Record</h3>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-regalNavy-primary/60 rounded-xl border border-white/5">
+                            <div class="text-3xl sm:text-4xl font-extrabold text-white">45+</div>
+                            <div class="text-xs text-gray-300 mt-1">Organizations Supported</div>
+                        </div>
+                        <div class="p-4 bg-regalNavy-primary/60 rounded-xl border border-white/5">
+                            <div class="text-3xl sm:text-4xl font-extrabold text-white">100%</div>
+                            <div class="text-xs text-gray-300 mt-1">Legally Compliant</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="text-xs uppercase font-semibold text-gray-300 tracking-wider">Trusted Partner For:</h4>
+                        <ul class="space-y-2 text-sm text-gray-200">
+                            <li class="flex items-center">
+                                <span class="w-1.5 h-1.5 rounded-full bg-regalGold-primary mr-2"></span>
+                                National & International NGOs
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-1.5 h-1.5 rounded-full bg-regalGold-primary mr-2"></span>
+                                United Nations (UN) Agencies
+                            </li>
+                            <li class="flex items-center">
+                                <span class="w-1.5 h-1.5 rounded-full bg-regalGold-primary mr-2"></span>
+                                Government Institutions & Foundations
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-2 border-t border-white/10 text-center text-xs text-gray-300 italic">
+                        "Your Trusted Partner for Organizational Excellence"
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LOGO BANNER (PARTNERS & DONORS CONTEXT) -->
+    <div class="bg-gray-100 py-6 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-xs font-bold text-gray-500 uppercase tracking-widest mb-4">Supporting Organizations Mobilizing Funds From</p>
+            <div class="flex flex-wrap justify-center items-center gap-6 md:gap-12 opacity-75">
+                <span class="text-gray-600 font-bold text-sm tracking-wider flex items-center"><span class="w-2.5 h-2.5 rounded-full bg-blue-600 mr-1.5"></span>UNITED NATIONS</span>
+                <span class="text-gray-600 font-bold text-sm tracking-wider flex items-center"><span class="w-2.5 h-2.5 rounded-full bg-yellow-500 mr-1.5"></span>EUROPEAN UNION</span>
+                <span class="text-gray-600 font-bold text-sm tracking-wider flex items-center"><span class="w-2.5 h-2.5 rounded-full bg-green-600 mr-1.5"></span>BILATERAL DONORS</span>
+                <span class="text-gray-600 font-bold text-sm tracking-wider flex items-center"><span class="w-2.5 h-2.5 rounded-full bg-red-600 mr-1.5"></span>HUMANITARIAN FUNDS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block mb-2">Who We Are</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold text-regalNavy-primary">About REGALFRONT Consultancy</h2>
+                <div class="h-1 w-20 bg-regalGold-primary mx-auto mt-4"></div>
+                <p class="text-gray-600 mt-4 text-base">
+                    Incorporated under the laws of the Federal Democratic Republic of Ethiopia, we specialize in offering technical, capacity-building, and advisory services that translate development ambitions into actionable, fundable initiatives.
+                </p>
+            </div>
+
+            <!-- Vision, Mission & Profile Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-16">
+                
+                <!-- Left Hand Details & Legal Frame -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-regalNavy-primary to-regalNavy-secondary text-white p-8 rounded-2xl flex flex-col justify-between shadow-lg">
+                    <div>
+                        <h3 class="serif-title text-2xl font-bold text-regalGold-primary mb-4">Firm Profile & Compliance</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            REGALFRONT Consultancy PLC is fully compliant with statutory and administrative legal requirements within Ethiopia. We offer direct alignment with global institutional standards of humanitarian assistance, multi-sector programming, and development administration.
+                        </p>
+                    </div>
+
+                    <div class="space-y-3.5 border-t border-white/10 pt-6 text-sm text-gray-200">
+                        <div class="flex justify-between border-b border-white/5 pb-2">
+                            <span>Corporate Status</span>
+                            <span class="font-semibold text-white">Active & Licensed</span>
+                        </div>
+                        <div class="flex justify-between border-b border-white/5 pb-2">
+                            <span>Jurisdiction</span>
+                            <span class="font-semibold text-white">Addis Ababa, Ethiopia</span>
+                        </div>
+                        <div class="flex justify-between pb-2">
+                            <span>Head Office Location</span>
+                            <span class="font-semibold text-white text-right">Lem Hotel Bldg, 4th Floor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision & Mission Grid -->
+                <div class="lg:col-span-7 flex flex-col justify-between gap-6">
+                    
+                    <!-- Vision Card -->
+                    <div class="bg-gray-50 border border-gray-100 p-6 rounded-2xl shadow-sm flex items-start space-x-4">
+                        <div class="p-3 bg-regalGold-100 rounded-xl text-regalGold-600 flex-shrink-0">
+                            <!-- Vision Eye SVG -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-regalNavy-primary mb-1">Our Vision</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                To become the leading consultancy and advisory firm in Africa providing innovative, impactful, and sustainable solutions for organizations and institutions.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Mission Card -->
+                    <div class="bg-gray-50 border border-gray-100 p-6 rounded-2xl shadow-sm flex items-start space-x-4">
+                        <div class="p-3 bg-blue-100 rounded-xl text-blue-800 flex-shrink-0">
+                            <!-- Target Dart SVG -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-regalNavy-primary mb-1">Our Mission</h4>
+                            <p class="text-sm text-gray-600 leading-relaxed">
+                                To strengthen organizations through professional consulting, resource mobilization, capacity development, and strategic advisory services that contribute to sustainable development and organizational excellence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Leadership Card (Mr. Jemal Jibril) -->
+                    <div class="bg-regalGold-50 border border-regalGold-100 p-6 rounded-2xl shadow-sm">
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-4">
+                            <div class="w-16 h-16 rounded-full bg-regalNavy-primary flex items-center justify-center text-white text-xl font-bold border-2 border-regalGold-primary shadow">
+                                JJ
+                            </div>
+                            <div class="text-center sm:text-left space-y-1">
+                                <h4 class="text-base font-bold text-regalNavy-primary">Mr. Jemal Jibril Hussien</h4>
+                                <span class="inline-block bg-regalGold-100 text-regalGold-700 text-xs px-2.5 py-0.5 rounded-full font-semibold mb-2">General Manager</span>
+                                <p class="text-xs text-gray-600 leading-relaxed">
+                                    Mr. Jemal Jibril Hussien brings extensive, battle-tested expertise in humanitarian response, development programming, multi-lateral proposal formulation, and operational compliance. Under his leadership, REGALFRONT ensures top-tier project delivery.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Core Values Segment -->
+            <div class="mt-12 bg-gray-50 rounded-2xl p-8 border border-gray-100">
+                <h3 class="text-center text-lg font-bold text-regalNavy-primary mb-6">Our Governing Core Values</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Professionalism</div>
+                        <p class="text-xs text-gray-500 mt-1">High-quality services with maximum rigor</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Integrity</div>
+                        <p class="text-xs text-gray-500 mt-1">Moral clarity and ethical standards</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Accountability</div>
+                        <p class="text-xs text-gray-500 mt-1">Responsible and transparent systems</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Innovation</div>
+                        <p class="text-xs text-gray-500 mt-1">Cutting-edge strategic frameworks</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Excellence</div>
+                        <p class="text-xs text-gray-500 mt-1">Surpassing target outcomes consistently</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Partnership</div>
+                        <p class="text-xs text-gray-500 mt-1">Cooperative pathways for longevity</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Client Focus</div>
+                        <p class="text-xs text-gray-500 mt-1">Tailored deliverables for key partners</p>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl text-center border border-gray-100 shadow-sm">
+                        <div class="text-regalGold-primary font-bold text-lg">Leadership</div>
+                        <p class="text-xs text-gray-500 mt-1">Guiding industry-wide best practices</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KEY SERVICES SECTION (Interactive Explorer) -->
+    <section id="services" class="py-16 sm:py-24 bg-gray-50 border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block mb-2">Our Capabilities</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold text-regalNavy-primary">Key Advisory & Consulting Services</h2>
+                <div class="h-1 w-20 bg-regalGold-primary mx-auto mt-4"></div>
+                <p class="text-gray-600 mt-4 text-sm">
+                    We offer highly specialized consultancy services designed to help organizations secure grants, construct strategic visions, and deploy robust monitoring frameworks.
+                </p>
+            </div>
+
+            <!-- Live Search/Filter for Services -->
+            <div class="max-w-md mx-auto mb-10">
+                <div class="relative">
+                    <input type="text" id="service-search" placeholder="Search services (e.g., proposal, training)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-white shadow-sm text-sm">
+                    <div class="absolute left-3.5 top-3.5 text-gray-400">
+                        <!-- Search Icon -->
+                        <svg class="w-4.5 h-4.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services Dynamic Grid -->
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Service Card 1 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="proposal grant writing design acquisition">
+                    <div>
+                        <div class="w-12 h-12 bg-regalGold-100 rounded-xl flex items-center justify-center text-regalGold-700 mb-4 font-bold text-lg">01</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Proposal Development & Grant Acquisition</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Formulation of highly competitive concept notes, project designs, and technical narratives. We produce comprehensive project budgets and multi-sector logical frameworks designed to satisfy rigorous donor criteria.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">Acquisition</span>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="resource mobilization fundraising funding capital">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-800 mb-4 font-bold text-lg">02</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Resource Mobilization & Fundraising</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Strategic mappings of donors and institutional support structures. We develop long-term resource engagement plans to connect your organizational ideas directly to bilateral, UN, and international private foundations.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">Fundraising</span>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="capacity development institutional assessment training">
+                    <div>
+                        <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center text-green-800 mb-4 font-bold text-lg">03</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Organizational Capacity Development</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Conducting institutional assessments and strengthening internal systems including governance, risk profiles, human resource capabilities, and overall organizational transparency to attract international partnerships.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">Strengthening</span>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="strategic planning development roadmap vision">
+                    <div>
+                        <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-800 mb-4 font-bold text-lg">04</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Strategic Planning & Roadmapping</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Facilitating dynamic strategic layout processes for multi-year missions. We assist teams in diagnosing strengths and crafting localized theories of change to navigate transitioning development climates.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">Strategy</span>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="meal monitoring evaluation learning assessment baseline">
+                    <div>
+                        <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center text-red-800 mb-4 font-bold text-lg">05</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Monitoring, Evaluation & Learning (MEAL)</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Formulation of robust, result-based monitoring frameworks. We provide external baseline studies, mid-term evaluations, learning agenda designs, and post-project compliance reviews for development initiatives.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">MEAL</span>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between transition-all hover:shadow-md hover:-translate-y-1 duration-200" data-tags="training advisory management financial governance project cycle">
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-800 mb-4 font-bold text-lg">06</div>
+                        <h3 class="text-lg font-bold text-regalNavy-primary mb-2">Training & Capacity Building Workshops</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Custom modules delivering actionable capacity development in: Project Cycle Management, Proposal Writing, Financial Administration, Humanitarian Core Standards, and Strategic Organizational Governance.
+                        </p>
+                    </div>
+                    <span class="text-xs bg-regalNavy-50 text-regalNavy-primary px-2.5 py-1 rounded font-semibold self-start uppercase">Capacity Building</span>
+                </div>
+
+            </div>
+
+            <!-- Empty Search State -->
+            <div id="empty-services" class="hidden text-center py-12">
+                <p class="text-gray-500">No services match your search criteria. Please try different keywords.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTORS WE SUPPORT -->
+    <section id="sectors" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block mb-2">Technical Alignment</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold text-regalNavy-primary">Sectors We Support</h2>
+                <div class="h-1 w-20 bg-regalGold-primary mx-auto mt-4"></div>
+                <p class="text-gray-600 mt-4 text-sm">
+                    Our technical experts provide specialized alignment within principal humanitarian cluster disciplines and sustainable development parameters.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                
+                <!-- Sector 1: Health -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-red-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Health</span>
+                </div>
+
+                <!-- Sector 2: WASH -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-blue-500 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">WASH</span>
+                </div>
+
+                <!-- Sector 3: Education -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-yellow-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Education</span>
+                </div>
+
+                <!-- Sector 4: Protection -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-indigo-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Protection</span>
+                </div>
+
+                <!-- Sector 5: Food Security -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-emerald-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Food Security</span>
+                </div>
+
+                <!-- Sector 6: Nutrition -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-orange-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Nutrition</span>
+                </div>
+
+                <!-- Sector 7: Livelihoods -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-teal-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Livelihoods</span>
+                </div>
+
+                <!-- Sector 8: Governance -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-sky-700 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Governance</span>
+                </div>
+
+                <!-- Sector 9: Economic Empowerment -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-emerald-700 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Economic Empowerment</span>
+                </div>
+
+                <!-- Sector 10: Emergency Response -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-rose-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Emergency Response</span>
+                </div>
+
+                <!-- Sector 11: Institutional Dev -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-regalGold-primary mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Institutional Dev</span>
+                </div>
+
+                <!-- Sector 12: Capacity Dev -->
+                <div class="p-6 bg-gray-50 border border-gray-100 rounded-2xl text-center flex flex-col items-center hover:bg-regalGold-50 transition duration-150 group">
+                    <div class="w-10 h-10 text-cyan-600 mb-3 group-hover:scale-110 transition-transform">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    </div>
+                    <span class="font-bold text-sm text-regalNavy-primary text-center">Capacity Dev</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- IMPACT & PORTFOLIO COMPONENT -->
+    <section id="impact" class="py-16 sm:py-24 bg-regalNavy-primary text-white relative overflow-hidden">
+        <!-- Decorative subtle ambient gradient glow (no dot grid overlays) -->
+        <div class="absolute inset-0 opacity-15">
+            <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-regalGold-primary filter blur-[120px]"></div>
+            <div class="absolute -bottom-40 -right-40 w-96 h-96 rounded-full bg-blue-500 filter blur-[120px]"></div>
+        </div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Details -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block">Proven Track Record</span>
+                    <h2 class="serif-title text-3xl sm:text-4xl font-bold leading-tight">Supported Over 45+ Active Organizations</h2>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Through highly professional engagement strategy mapping, rigorous proposal writing, and organizational analysis systems, we help organizations secure multi-sectoral development funding.
+                    </p>
+
+                    <div class="space-y-4 pt-4 border-t border-white/10">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 rounded-full bg-regalGold-primary flex items-center justify-center text-regalNavy-primary text-xs font-bold flex-shrink-0 mt-0.5">✓</div>
+                            <div>
+                                <h4 class="font-bold text-gray-100 text-sm">National & International NGOs</h4>
+                                <p class="text-xs text-gray-400">Technical advisory matching strict multi-donor framework guidelines.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 rounded-full bg-regalGold-primary flex items-center justify-center text-regalNavy-primary text-xs font-bold flex-shrink-0 mt-0.5">✓</div>
+                            <div>
+                                <h4 class="font-bold text-gray-100 text-sm">Bilateral & Multilateral Donors</h4>
+                                <p class="text-xs text-gray-400">Proposal alignment with direct European Union, UN, and bilateral requirements.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Live Success Simulation Frame -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white text-gray-800 rounded-2xl p-6 sm:p-8 shadow-2xl relative">
+                        
+                        <!-- Mini Tabs inside Portfolio Display -->
+                        <div class="flex border-b border-gray-200 pb-3 mb-6 gap-4">
+                            <button onclick="toggleImpactTab('humanitarian')" id="tab-btn-humanitarian" class="impact-tab-btn font-bold text-sm text-regalNavy-primary border-b-2 border-regalGold-primary pb-2 focus:outline-none">
+                                Humanitarian Impact
+                            </button>
+                            <button onclick="toggleImpactTab('development')" id="tab-btn-development" class="impact-tab-btn font-medium text-sm text-gray-500 pb-2 focus:outline-none">
+                                Development Systems
+                            </button>
+                        </div>
+
+                        <!-- Tab Content: Humanitarian -->
+                        <div id="impact-content-humanitarian" class="space-y-4">
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h4 class="font-bold text-regalNavy-primary text-sm">Emergency Food Security & Nutrition</h4>
+                                <p class="text-xs text-gray-600 mt-1">
+                                    Prepared complete grant application securing multi-sector emergency aid in pastoral and underserved highland regions.
+                                </p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h4 class="font-bold text-regalNavy-primary text-sm">Water, Sanitation & Hygiene (WASH) Response</h4>
+                                <p class="text-xs text-gray-600 mt-1">
+                                    Developed technical narrative detailing water systems restoration and community hygiene mobilization models.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Tab Content: Development (Hidden initially) -->
+                        <div id="impact-content-development" class="hidden space-y-4">
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h4 class="font-bold text-regalNavy-primary text-sm">Institutional Capacity Strengthening</h4>
+                                <p class="text-xs text-gray-600 mt-1">
+                                    Assessed and strengthened governance, financial risk management, and MEAL frameworks for local NGO partners.
+                                </p>
+                            </div>
+                            <div class="p-4 bg-gray-50 rounded-xl border border-gray-100">
+                                <h4 class="font-bold text-regalNavy-primary text-sm">Strategic Education and Livelihoods Roadmap</h4>
+                                <p class="text-xs text-gray-600 mt-1">
+                                    Facilitated interactive multi-stakeholder workshops to formulate 5-year strategic organizational visions.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 text-center">
+                            <span class="inline-block bg-regalGold-100 text-regalGold-700 text-xs px-3 py-1 rounded-full font-bold">
+                                Over 45 Civil Society Entities Supported
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWS, EVENTS & OPPORTUNITIES -->
+    <section id="opportunities" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block mb-2">Updates Portal</span>
+                <h2 class="serif-title text-3xl sm:text-4xl font-bold text-regalNavy-primary">Opportunities & Training Alerts</h2>
+                <div class="h-1 w-20 bg-regalGold-primary mx-auto mt-4"></div>
+                <p class="text-gray-600 mt-4 text-sm">
+                    Keep track of our upcoming capacity-building programs, proposal development workshops, and key donor engagement briefings.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Card 1 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 flex flex-col justify-between shadow-sm">
+                    <div class="p-6">
+                        <span class="text-xs bg-regalGold-100 text-regalGold-700 px-2.5 py-1 rounded font-bold uppercase tracking-wider block w-max mb-3">Workshop Alert</span>
+                        <h3 class="font-bold text-lg text-regalNavy-primary mb-2">Advanced Proposal Writing Workshop</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Practical capacity building covering result-based logical frameworks, budgeting for international donors (EU, UN, USAID), and co-financing alignment.
+                        </p>
+                    </div>
+                    <div class="p-6 border-t border-gray-100 bg-white flex justify-between items-center">
+                        <span class="text-xs text-gray-500">Addis Ababa, Ethiopia</span>
+                        <a href="#contact" class="text-xs font-bold text-regalGold-primary hover:underline">Request Seat &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 flex flex-col justify-between shadow-sm">
+                    <div class="p-6">
+                        <span class="text-xs bg-blue-100 text-blue-800 px-2.5 py-1 rounded font-bold uppercase tracking-wider block w-max mb-3">Funding Update</span>
+                        <h3 class="font-bold text-lg text-regalNavy-primary mb-2">Local NGO Fund Mapping 2026</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Direct strategic advisory reports mapping active humanitarian and development donor interests inside East Africa for structural program planning.
+                        </p>
+                    </div>
+                    <div class="p-6 border-t border-gray-100 bg-white flex justify-between items-center">
+                        <span class="text-xs text-gray-500">Regular Publication</span>
+                        <a href="#contact" class="text-xs font-bold text-regalGold-primary hover:underline">Inquire Detail &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden border border-gray-100 flex flex-col justify-between shadow-sm">
+                    <div class="p-6">
+                        <span class="text-xs bg-green-100 text-green-800 px-2.5 py-1 rounded font-bold uppercase tracking-wider block w-max mb-3">Institutional Resource</span>
+                        <h3 class="font-bold text-lg text-regalNavy-primary mb-2">MEAL Accountability Auditing</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Launch of special assessment services matching local humanitarian implementers to Core Humanitarian Standard (CHS) benchmarks.
+                        </p>
+                    </div>
+                    <div class="p-6 border-t border-gray-100 bg-white flex justify-between items-center">
+                        <span class="text-xs text-gray-500">Consultancy Advisory</span>
+                        <a href="#contact" class="text-xs font-bold text-regalGold-primary hover:underline">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT US SECTION (Interactive Inquiry Form & Live Map) -->
+    <section id="contact" class="py-16 sm:py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+                
+                <!-- Left Info Panel -->
+                <div class="lg:col-span-5 space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <span class="text-regalGold-primary font-bold text-xs uppercase tracking-widest block">Contact Portal</span>
+                        <h2 class="serif-title text-3xl sm:text-4xl font-bold text-regalNavy-primary">Connect with Our Experts</h2>
+                        <div class="h-1 w-20 bg-regalGold-primary"></div>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Looking to build a competitive grant application? Need to restructure your organization's monitoring systems? Our team under the leadership of Mr. Jemal Jibril Hussien is ready to support you.
+                        </p>
+                    </div>
+
+                    <!-- Direct Contact Vectors -->
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-regalGold-primary flex-shrink-0 border border-gray-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-400 uppercase">Telephone</h4>
+                                <p class="text-sm font-bold text-regalNavy-primary mt-0.5">+251 911 705 684</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-regalGold-primary flex-shrink-0 border border-gray-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-400 uppercase">Email</h4>
+                                <p class="text-sm font-bold text-regalNavy-primary mt-0.5">admin@regalefrontconsultancyplc.et</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-10 h-10 rounded-lg bg-white shadow-sm flex items-center justify-center text-regalGold-primary flex-shrink-0 border border-gray-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-400 uppercase">Head Office Location</h4>
+                                <p class="text-sm font-bold text-regalNavy-primary mt-0.5">
+                                    Lem Hotel Building, 4th Floor,<br>
+                                    Addis Ababa, Ethiopia
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Google Map Frame -->
+                    <div class="bg-white rounded-xl p-3 border border-gray-200 shadow-sm space-y-3">
+                        <div class="w-full h-48 rounded-lg overflow-hidden relative">
+                            <!-- Clean embedded search map highlighting Lem Hotel, Addis Ababa -->
+                            <iframe 
+                                class="w-full h-full border-0" 
+                                src="https://maps.google.com/maps?q=Lem%20Hotel,%20Addis%20Ababa,%20Ethiopia&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                        <a 
+                            href="https://maps.google.com/?q=Lem+Hotel,+Addis+Ababa,+Ethiopia" 
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            class="flex items-center justify-center w-full bg-regalNavy-primary hover:bg-regalNavy-secondary text-white font-bold py-2 px-4 rounded-lg text-xs transition duration-150 border border-regalGold-primary/30"
+                        >
+                            <svg class="w-4 h-4 mr-1.5 text-regalGold-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            Open in Google Maps
+                        </a>
+                    </div>
+
+                    <!-- Business Hours -->
+                    <div class="bg-white rounded-xl p-4 border border-gray-200 text-xs space-y-1.5">
+                        <div class="font-bold text-regalNavy-primary">Operational Hours</div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Monday - Friday</span>
+                            <span class="font-semibold text-gray-700">8:30 AM – 5:30 PM</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Saturday</span>
+                            <span class="font-semibold text-gray-700">9:00 AM – 1:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Form Frame -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="font-bold text-lg text-regalNavy-primary mb-6">Submit Consulting Inquiry</h3>
+                    
+                    <form id="consultation-form" onsubmit="handleFormSubmission(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Your Name *</label>
+                                <input type="text" id="form-name" required placeholder="e.g. Mr. Jemal Jibril" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Organization Name *</label>
+                                <input type="text" id="form-organization" required placeholder="e.g. REGALFRONT Consultancy PLC" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Email Address *</label>
+                                <input type="email" id="form-email" required placeholder="e.g. admin@regalefrontconsultancyplc.et" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Phone Number *</label>
+                                <input type="tel" id="form-phone" required placeholder="e.g. +251 911 705 684" class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Purpose of Inquiry / Subject *</label>
+                            <select id="form-subject" required class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm">
+                                <option value="" disabled selected>Select the purpose of your inquiry</option>
+                                <option value="Proposal Development Support">Proposal Development Support</option>
+                                <option value="Resource Mobilization / Fundraising">Resource Mobilization & Fundraising</option>
+                                <option value="Training & Capacity Building Request">Training & Capacity Building Request</option>
+                                <option value="Partnership / Coalition Opportunity">Partnership / Coalition Opportunity</option>
+                                <option value="Research & Assessment Services">Research & Assessment Services</option>
+                                <option value="Monitoring & Evaluation Frameworks">Monitoring & Evaluation Frameworks</option>
+                                <option value="General Corporate Consultation">General Consultation</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-500 uppercase mb-1">Inquiry / Project Details *</label>
+                            <textarea id="form-message" rows="4" required placeholder="Please provide details of your inquiry, including timeline, project scope, and any specific questions so our management team can review your case under the leadership of Mr. Jemal..." class="w-full px-3.5 py-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-regalGold-primary bg-gray-50 text-sm"></textarea>
+                        </div>
+
+                        <div class="flex items-start">
+                            <input type="checkbox" id="form-consent" required class="mt-1 mr-2.5 rounded accent-regalGold-primary">
+                            <span class="text-xs text-gray-500 leading-normal">I acknowledge that this inquiry is routed directly to the administrative and technical experts of REGALFRONT Consultancy PLC.</span>
+                        </div>
+
+                        <div id="form-error" class="hidden text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg px-3.5 py-2.5"></div>
+
+                        <button type="submit" class="w-full py-3 bg-regalNavy-primary hover:bg-regalNavy-secondary text-white font-bold rounded-lg transition duration-150 border border-regalGold-primary/40 shadow-md">
+                            Submit Inquiry
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-regalNavy-900 text-gray-300 pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+            
+            <!-- Column 1: Brand Info -->
+            <div class="space-y-4">
+                <div class="flex items-center space-x-2">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-regalGold-primary to-yellow-400 font-bold text-lg tracking-widest uppercase">REGALFRONT</span>
+                </div>
+                <p class="text-xs text-gray-400 leading-relaxed">
+                    Legally registered consulting firm providing top-tier professional resource mobilization, proposal writing, and organizational capacity development services inside East Africa.
+                </p>
+                <div class="text-xs text-regalGold-primary font-semibold">"Transforming Ideas into Funded Projects"</div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="space-y-4">
+                <h4 class="text-white font-bold text-sm tracking-wide">Quick Navigation</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#home" class="hover:text-regalGold-primary transition">Home Portal</a></li>
+                    <li><a href="#about" class="hover:text-regalGold-primary transition">Who We Are</a></li>
+                    <li><a href="#services" class="hover:text-regalGold-primary transition">Consulting Services</a></li>
+                    <li><a href="#sectors" class="hover:text-regalGold-primary transition">Sectors We Support</a></li>
+                    <li><a href="#impact" class="hover:text-regalGold-primary transition">Proven Metrics</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Legal & Registration -->
+            <div class="space-y-4">
+                <h4 class="text-white font-bold text-sm tracking-wide">Corporate Vision</h4>
+                <p class="text-xs text-gray-400 leading-relaxed">
+                    Dedicated to supporting civil society organizations, NGOs, foundations, and development partners in securing funding, establishing robust frameworks, and sustaining high operational impact.
+                </p>
+                <div class="text-xs text-gray-300 space-y-1">
+                    <div><span class="text-gray-500 font-semibold">Manager:</span> Mr. Jemal Jibril Hussien</div>
+                    <div><span class="text-gray-500 font-semibold">Governance Status:</span> Operational Excellence</div>
+                </div>
+            </div>
+
+            <!-- Column 4: Contact Core -->
+            <div class="space-y-4">
+                <h4 class="text-white font-bold text-sm tracking-wide">Get in Touch</h4>
+                <p class="text-xs text-gray-400 leading-relaxed">
+                    Lem Hotel Building, 4th Floor, Addis Ababa, Ethiopia
+                </p>
+                <div class="text-xs space-y-1">
+                    <div class="text-gray-300 font-bold">+251 911 705 684</div>
+                    <div class="text-regalGold-primary font-semibold">admin@regalefrontconsultancyplc.et</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+            <div>
+                &copy; 2026 REGALFRONT Consultancy PLC. All rights reserved. Registered in Ethiopia.
+            </div>
+            <div class="flex space-x-4">
+                <span class="hover:text-gray-400">Professionalism</span>
+                <span class="text-gray-700">|</span>
+                <span class="hover:text-gray-400">Integrity</span>
+                <span class="text-gray-700">|</span>
+                <span class="hover:text-gray-400">Accountability</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SUCCESS MODAL (Avoids browser alerts) -->
+    <div id="success-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeSuccessModal()"></div>
+        <!-- Content Container -->
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 text-center relative z-10 shadow-2xl border border-gray-100 transform scale-95 transition-transform duration-300">
+            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-green-600 mx-auto mb-4">
+                <!-- Checkmark SVG -->
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+            </div>
+            <h3 class="serif-title text-2xl font-bold text-regalNavy-primary mb-2">Inquiry Submitted!</h3>
+            <p class="text-xs text-gray-600 leading-relaxed mb-6">
+                Thank you for contacting REGALFRONT Consultancy PLC. Your details have been submitted. All inquiries are reviewed by our management team under the leadership of <strong class="text-regalNavy-primary">Mr. Jemal Jibril Hussien, General Manager</strong>.
+            </p>
+            <button onclick="closeSuccessModal()" class="w-full py-2.5 bg-regalNavy-primary hover:bg-regalNavy-secondary text-white font-bold rounded-lg text-sm transition">
+                Return to Portal
+            </button>
+        </div>
+    </div>
+
+    <!-- SCRIPT LOGIC -->
+    <script>
+        // Toggle Mobile Menu Drawer
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = document.getElementById('hamburger-icon');
+        const closeIcon = document.getElementById('close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            hamburgerIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+
+        // Search Filter for key services
+        const serviceSearch = document.getElementById('service-search');
+        const serviceCards = document.querySelectorAll('.service-card');
+        const emptyServices = document.getElementById('empty-services');
+
+        serviceSearch.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            serviceCards.forEach(card => {
+                const tags = card.getAttribute('data-tags').toLowerCase();
+                const text = card.textContent.toLowerCase();
+                if (tags.includes(query) || text.includes(query)) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            if (visibleCount === 0) {
+                emptyServices.classList.remove('hidden');
+            } else {
+                emptyServices.classList.add('hidden');
+            }
+        });
+
+        // Toggle Portfolio/Impact Tabs
+        function toggleImpactTab(tab) {
+            const humanitarianBtn = document.getElementById('tab-btn-humanitarian');
+            const developmentBtn = document.getElementById('tab-btn-development');
+            const humanitarianContent = document.getElementById('impact-content-humanitarian');
+            const developmentContent = document.getElementById('impact-content-development');
+
+            if (tab === 'humanitarian') {
+                humanitarianBtn.classList.add('text-regalNavy-primary', 'border-b-2', 'border-regalGold-primary');
+                humanitarianBtn.classList.remove('text-gray-500');
+                developmentBtn.classList.remove('text-regalNavy-primary', 'border-b-2', 'border-regalGold-primary');
+                developmentBtn.classList.add('text-gray-500');
+
+                humanitarianContent.classList.remove('hidden');
+                developmentContent.classList.add('hidden');
+            } else if (tab === 'development') {
+                developmentBtn.classList.add('text-regalNavy-primary', 'border-b-2', 'border-regalGold-primary');
+                developmentBtn.classList.remove('text-gray-500');
+                humanitarianBtn.classList.remove('text-regalNavy-primary', 'border-b-2', 'border-regalGold-primary');
+                humanitarianBtn.classList.add('text-gray-500');
+
+                developmentContent.classList.remove('hidden');
+                humanitarianContent.classList.add('hidden');
+            }
+        }
+
+        // Contact Form Handler — wired to the real backend
+        async function handleFormSubmission(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('form-name').value;
+            const org = document.getElementById('form-organization').value;
+            const email = document.getElementById('form-email').value;
+            const phone = document.getElementById('form-phone').value;
+            const subject = document.getElementById('form-subject').value;
+            const message = document.getElementById('form-message').value;
+
+            if (!name || !org || !email || !phone || !subject || !message) {
+                return;
+            }
+
+            const submitBtn = event.target.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting…';
+
+            const errorBox = document.getElementById('form-error');
+            if (errorBox) errorBox.classList.add('hidden');
+
+            try {
+                const response = await fetch('/api/submit.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        name: name,
+                        organization: org,
+                        email: email,
+                        phone: phone,
+                        subject: subject,
+                        message: message,
+                    }),
+                });
+
+                const data = await response.json().catch(() => ({}));
+
+                if (!response.ok || !data.success) {
+                    throw new Error(data.error || 'Could not save your inquiry. Please try again.');
+                }
+
+                // Real success — show the modal
+                const successModal = document.getElementById('success-modal');
+                successModal.classList.remove('hidden');
+                successModal.querySelector('.scale-95')?.classList.remove('scale-95');
+                successModal.querySelector('.scale-95')?.classList.add('scale-100');
+
+                // Push a conversion event for Google Tag Manager / Analytics
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'contact_form_submit',
+                    form_subject: subject,
+                });
+
+                document.getElementById('consultation-form').reset();
+            } catch (err) {
+                if (errorBox) {
+                    errorBox.textContent = err.message || 'Something went wrong. Please try again, or reach us directly by phone or email.';
+                    errorBox.classList.remove('hidden');
+                } else {
+                    alert(err.message || 'Something went wrong. Please try again, or reach us directly by phone or email.');
+                }
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalBtnText;
+            }
+        }
+
+        function closeSuccessModal() {
+            const successModal = document.getElementById('success-modal');
+            successModal.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
