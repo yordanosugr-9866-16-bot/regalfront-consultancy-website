@@ -9,14 +9,14 @@ and government institutions.
 
 ## What this project includes
 
-- **Frontend** — a single-page, responsive marketing site (hero, services,
+- **Frontend**: a single-page, responsive marketing site (hero, services,
   sectors, impact, opportunities, and a contact form) built with HTML,
   Tailwind CSS, and vanilla JavaScript.
-- **Backend** — a lightweight PHP API that:
+- **Backend**: a lightweight PHP API that:
   - Validates and saves contact-form submissions to a MySQL database
   - Sends an email notification for each new inquiry via SMTP (PHPMailer)
   - Serves a simple password-protected staff view to review submissions
-- **Analytics & SEO** — Google Tag Manager and Google Analytics 4 wired in,
+- **Analytics & SEO**: Google Tag Manager and Google Analytics 4 wired in,
   with a custom event fired on real (successful) form submissions so
   inquiries are tracked as conversions, not just page views. Verified in
   Google Search Console with a submitted sitemap.
