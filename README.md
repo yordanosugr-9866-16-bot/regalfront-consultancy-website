@@ -1,4 +1,4 @@
-# REGALFRONT Consultancy PLC — Website
+# REGALFRONT Consultancy PLC - Website
 
 Live site: [regalefrontconsultancyplc.et](https://regalefrontconsultancyplc.et)
 
